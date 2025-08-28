@@ -1,0 +1,7 @@
+{
+  "name": "BackgroundBoombox",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/baerchen201/LethalBackgroundBoombox",
+  "description": "The boombox now continues playing when you put it away, revolutionary stuff",
+  "dependencies": ["BepInEx-BepInExPack-5.4.2100"]
+}
